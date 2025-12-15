@@ -1,0 +1,3 @@
+en el uno hya que usar commit
+en el 2 hay que usar git restore
+en el 3 hay que usar git version add origin
