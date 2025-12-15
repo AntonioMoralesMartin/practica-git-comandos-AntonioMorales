@@ -1,3 +1,4 @@
 Ej 1 repo local y commits
 ej 2 staging parcial y deshacer cambios
 en el 3 hay que usar git version add origin
+Tarea nueva: Corregir tareas
