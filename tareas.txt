@@ -1,0 +1,3 @@
+Ej 1 repo local y commits
+ej 2 staging parcial y deshacer cambios
+Ej 3 repo remoto
